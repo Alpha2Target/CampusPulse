@@ -70,7 +70,7 @@ git init
 git add .
 git commit -m "CampusPulse: placement eligibility and tracking system"
 git branch -M main
-git remote add origin https://github.com/<your-username>/campuspulse.git
+git remote add origin https://github.com/Alpha2Target/campuspulse.git
 git push -u origin main
 ```
 
